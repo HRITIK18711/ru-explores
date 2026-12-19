@@ -4,30 +4,37 @@ import { useEffect, useState } from "react";
 
 export const stories = [
   {
+    id: 28,
+    slug: "hampi-karnataka-web-story",
+    title: "Hampi Karnataka",
+    createdBy: "Syed Adliya Ghayas",
+    image: "/Image/01-hampi-karnataka-web-story.jpg",
+  },
+  {
     id: 27,
     slug: "dudhwa-national-park-uttar-pradesh-web-story",
-    title: "dudhwa-national-park-uttar-pradesh",
+    title: "Dudhwa National Park Uttar Pradesh",
     createdBy: "Syed Adliya Ghayas",
     image: "/Image/01-dudhwa-national-park-uttar-pradesh-web-story.jpg",
   },
   {
     id: 26,
     slug: "butler-palace-lucknow-uttar-pradesh-web-story",
-    title: "Butler-Palace-Lucknow",
+    title: "Butler Palace Lucknow",
     createdBy: "Muhammad Shoaib",
     image: "/Image/01-butler-palace-lucknow-uttar-pradesh-web-story.jpg",
   },
   {
     id: 25,
     slug: "jaunpur-uttar-pradesh-web-story",
-    title: "Jaunpur-Uttar-Pradesh",
+    title: "Jaunpur Uttar Pradesh",
     createdBy: "Atika Bano",
     image: "/Image/01-jaunpur-uttar-pradesh-web-story.jpg",
   },
 {
     id: 24,
     slug: "all-saints-garrison-church-lucknow-uttar-pradesh-web-story",
-    title: "All-Saints-Garrison-Church",
+    title: "All Saints Garrison Church",
     createdBy: "Syed Adliya Ghayas",
     image: "/Image/01-all-saints-garrison-church-lucknow-uttar-pradesh.jpg",
   },  
@@ -35,7 +42,7 @@ export const stories = [
     {
     id: 22,
     slug: "bara-imambara-lucknow",
-    title: "Bara-Imambara-Lucknow",
+    title: "Bara Imambara Lucknow",
     createdBy: "Saniya Mishra",
     image: "/Image/bara-imambara-lucknow-01.jpg",
   }, 
@@ -44,7 +51,7 @@ export const stories = [
   {
     id: 23,
     slug: "old-lucknow-heritage-walk",
-    title: "Old-Lucknow-Heritage-Walk",
+    title: "Old Lucknow Heritage Walk",
     createdBy: "Saniya Mishra",
     image: "/Image/01- old-lucknow-heritage-walk-lucknow-uttar-pradesh.jpg",
   }, 

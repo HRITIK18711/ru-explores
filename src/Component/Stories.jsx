@@ -347,6 +347,22 @@ const storiesData = {
     
      
   ],
+ "hampi-karnataka-web-story": [
+    {image: "/Image/01-hampi-karnataka-web-story.jpg"},
+    {image: "/Image/02-hampi-karnataka-web-story.jpg"},
+    {image: "/Image/03-hampi-karnataka-web-story.jpg"},
+    {image: "/Image/04-hampi-karnataka-web-story.jpg"},
+    {image: "/Image/05-hampi-karnataka-web-story.jpg"},
+    {image: "/Image/06-hampi-karnataka-web-story.jpg"},
+    {image: "/Image/07-hampi-karnataka-web-story.jpg"},
+    {image: "/Image/08-hampi-karnataka-web-story.jpg"},
+    {image: "/Image/09-hampi-karnataka-web-story.jpg"},
+    {image: "/Image/10-hampi-karnataka-web-story.jpg"},
+    {image: "/Image/11-hampi-karnataka-web-story.jpg"},
+    {image: "/Image/12-hampi-karnataka-web-story.jpg"},
+    
+     
+  ], 
 };
 
 const thumbnails = {
