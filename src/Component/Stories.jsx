@@ -363,6 +363,19 @@ const storiesData = {
     
      
   ], 
+  "teele-wali-masjid-lucknow-uttar-pradesh-web-story": [
+    {image: "/Image/01-teele-wali-masjid-lucknow-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/02-teele-wali-masjid-lucknow-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/03-teele-wali-masjid-lucknow-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/04-teele-wali-masjid-lucknow-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/05-teele-wali-masjid-lucknow-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/06-teele-wali-masjid-lucknow-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/07-teele-wali-masjid-lucknow-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/08-teele-wali-masjid-lucknow-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/09-teele-wali-masjid-lucknow-uttar-pradesh-web-story.jpg"},
+    
+     
+  ],
 };
 
 const thumbnails = {
