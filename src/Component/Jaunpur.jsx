@@ -14,7 +14,7 @@ const Jaunpur = () => {
 
                 {/* TITLE */}
                 <h1 className="text-3xl md:text-4xl font-bold mb-4">
-                    Shiraj-E-Hind Jaunpur: A Journey Through Sharqi Grandeur
+                    Shiraz-E-Hind Jaunpur: A Journey Through Sharqi Grandeur
                 </h1>
 
                 <p className="text-gray-600 mb-6">
