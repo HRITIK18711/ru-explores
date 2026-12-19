@@ -331,6 +331,22 @@ const storiesData = {
     
      
   ],
+  "dudhwa-national-park-uttar-pradesh-web-story": [
+    {image: "/Image/01-dudhwa-national-park-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/02-dudhwa-national-park-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/03-dudhwa-national-park-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/04-dudhwa-national-park-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/05-dudhwa-national-park-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/06-dudhwa-national-park-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/07-dudhwa-national-park-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/08-dudhwa-national-park-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/09-dudhwa-national-park-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/10-dudhwa-national-park-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/11-dudhwa-national-park-uttar-pradesh-web-story.jpg"},
+    {image: "/Image/12-dudhwa-national-park-uttar-pradesh-web-story.jpg"},
+    
+     
+  ],
 };
 
 const thumbnails = {

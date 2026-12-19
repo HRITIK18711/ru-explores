@@ -4,6 +4,13 @@ import { useEffect, useState } from "react";
 
 export const stories = [
   {
+    id: 27,
+    slug: "dudhwa-national-park-uttar-pradesh-web-story",
+    title: "dudhwa-national-park-uttar-pradesh",
+    createdBy: "Syed Adliya Ghayas",
+    image: "/Image/01-dudhwa-national-park-uttar-pradesh-web-story.jpg",
+  },
+  {
     id: 26,
     slug: "butler-palace-lucknow-uttar-pradesh-web-story",
     title: "Butler-Palace-Lucknow",
