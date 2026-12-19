@@ -4,6 +4,13 @@ import { useEffect, useState } from "react";
 
 export const stories = [
   {
+    id: 30,
+    slug: "national-chambal-wildlife-sanctuary-web-story",
+    title: "National Chambal Wildlife Sanctuary",
+    createdBy: "Muhammad Shoaib",
+    image: "/Image/01-national-chambal-wildlife-sanctuary-web-story.jpg",
+  },
+  {
     id: 29,
     slug: "teele-wali-masjid-lucknow-uttar-pradesh-web-story",
     title: "Teele Wali Masjid Lucknow",

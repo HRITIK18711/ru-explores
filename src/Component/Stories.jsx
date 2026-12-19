@@ -376,6 +376,21 @@ const storiesData = {
     
      
   ],
+  "national-chambal-wildlife-sanctuary-web-story": [
+    {image: "/Image/01-national-chambal-wildlife-sanctuary-web-story.jpg"},
+    {image: "/Image/02-national-chambal-wildlife-sanctuary-web-story.jpg"},
+    {image: "/Image/03-national-chambal-wildlife-sanctuary-web-story.jpg"},
+    {image: "/Image/04-national-chambal-wildlife-sanctuary-web-story.jpg"},
+    {image: "/Image/05-national-chambal-wildlife-sanctuary-web-story.jpg"},
+    {image: "/Image/06-national-chambal-wildlife-sanctuary-web-story.jpg"},
+    {image: "/Image/07-national-chambal-wildlife-sanctuary-web-story.jpg"},
+    {image: "/Image/08-national-chambal-wildlife-sanctuary-web-story.jpg"},
+    {image: "/Image/09-national-chambal-wildlife-sanctuary-web-story.jpg"},
+    {image: "/Image/10-national-chambal-wildlife-sanctuary-web-story.jpg"},
+    {image: "/Image/11-national-chambal-wildlife-sanctuary-web-story.jpg"},
+    
+     
+  ],
 };
 
 const thumbnails = {
