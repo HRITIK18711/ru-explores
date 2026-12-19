@@ -1,4 +1,3 @@
-import { image, title } from "framer-motion/client";
 import React from "react";
 import { Link } from "react-router-dom";
 
@@ -46,52 +45,45 @@ const trending_stories = [
 
 export default function TrendingSidebar() {
   return (
-    <div className="w-full px-2 sm:px-4 md:px-10 mt-6">
-
-      <div className="
-        w-full max-w-[1100px] py-15 px-4 md:px-10 ml-40 rounded-2xl
-        
-        bg-black/50 backdrop-blur-md
-        sm:bg-black/30
-        lg:bg-white lg:backdrop-blur-0 lg:shadow-lg
-      ">
-
+    <div className="w-full px-3 sm:px-6 md:px-10 mt-6 overflow-hidden">
+      <div
+        className="
+          w-full max-w-[1100px] py-6 sm:py-8 lg:py-15 px-4 md:px-10 lg:ml-40 rounded-2xl
+          bg-black/50 backdrop-blur-md
+          sm:bg-black/30
+          lg:bg-white lg:backdrop-blur-0 lg:shadow-lg
+        "
+      >
         {/* HEADING */}
-        <h2 className="text-2xl sm:text-3xl font-bold mb-5 text-white lg:text-black">
+        <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold mb-4 sm:mb-5 text-white lg:text-black">
           Trending Photo Stories / Articles
         </h2>
 
         {/* LIST */}
-        <div className="h-[270px] overflow-y-auto pr-2">
-
+        <div className="h-[320px] lg:h-[270px] overflow-y-auto pr-1 sm:pr-2">
           {trending_stories.map((item) => (
-            <Link to={`/${item.slug}`} key={item.slug}>
-
-              <div className="
-                flex items-center gap-4 mb-4 p-2 rounded-lg
-                hover:bg-white/10 lg:hover:bg-gray-100
-                transition
-              ">
-
+            <Link to={`/${item.slug}`} key={item.slug} className="block">
+              <div
+                className="
+                  flex items-center gap-3 sm:gap-4 mb-3 sm:mb-4 p-2 rounded-lg
+                  hover:bg-white/10 lg:hover:bg-gray-100
+                  transition
+                "
+              >
                 <img
                   src={item.image}
                   alt={item.title}
-                  className="w-[110px] h-[80px] object-cover rounded-md"
+                  className="w-[88px] h-[64px] sm:w-[110px] sm:h-[80px] shrink-0 object-cover rounded-md"
                 />
 
-                <p className="text-sm sm:text-base font-medium text-white lg:text-black">
+                <p className="text-xs sm:text-sm md:text-base font-medium leading-snug text-white lg:text-black line-clamp-3">
                   {item.title}
                 </p>
-
               </div>
-
             </Link>
           ))}
-
         </div>
-
       </div>
-
     </div>
   );
 }
