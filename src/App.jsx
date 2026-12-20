@@ -65,6 +65,7 @@ import Annapurna from "./Component/Annapurna";
 import Boudhanath from "./Component/Boudhanath";
 import GarissonChurch from "./Component/GarrisonChurch";
 import Jaunpur from "./Component/Jaunpur";
+import Manang from "./Component/Manang";
 function ScrollToTop() {
   const { pathname } = useLocation();
   useEffect(() => {
@@ -168,7 +169,10 @@ function App() {
                 element={<Annapurna />}
               /> 
               
-
+              <Route
+                path="/manang-nepal-travel-guide"
+                element={<Manang/>}
+              /> 
 
               <Route
                 path="/pracheen-hanuman-mandir-connaught-place-delhi-travel-guide"
