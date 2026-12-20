@@ -1,24 +1,62 @@
 import React, { useEffect, useState } from "react";
 import { Helmet } from "react-helmet";
+import { Link } from "react-router-dom";
 
 const cards = [
-  { title: "Delhi", img: "/Image/india-gate-delhi-02.png" },
-  { title: "Uttar Pradesh", img: "/Image/bara-imambara-lucknow-uttar-pradesh-travel-guide-01.jpg" },
-  { title: "Uttarakhand", img: "/Image/chopta-tungnath-chandrashila-trek-uttarakhand-01.jpg" },
-  { title: "Nepal", img: "/Image/03-pashupatinath-temple-kathmandu-nepal.jpg" },
+  { title: "Delhi", 
+    img: "/Image/india-gate-delhi-02.png",
+     link: "/delhi",
+  },
+  {
+    title: "Uttar Pradesh",
+    img: "/Image/bara-imambara-lucknow-uttar-pradesh-travel-guide-01.jpg",
+    link: "/uttar-pradesh",
+  },
+  { title: "Uttarakhand", 
+    img: "/Image/chopta-tungnath-chandrashila-trek-uttarakhand-01.jpg",
+     link: "/uttarakhand"
+  },
+  { title: "Nepal", 
+    img: "/Image/03-pashupatinath-temple-kathmandu-nepal.jpg",
+    link: "/nepal" 
+
+  },
 ];
 
 export default function Main_News_Section() {
   const [index, setIndex] = useState(0);
 
   const next = () => setIndex((i) => (i + 1) % cards.length);
-  const prev = () =>
-    setIndex((i) => (i - 1 + cards.length) % cards.length);
+  const prev = () => setIndex((i) => (i - 1 + cards.length) % cards.length);
 
   useEffect(() => {
     const timer = setInterval(next, 3000);
     return () => clearInterval(timer);
   }, []);
+
+  const renderCard = (item, extraClass = "") => {
+    const content = (
+      <div className="relative rounded-2xl overflow-hidden shadow-lg">
+        <img
+          src={item.img}
+          alt={item.title}
+          className="w-full h-[300px] object-cover group-hover:scale-110 transition duration-500"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+        <h3 className="absolute bottom-4 left-4 text-white text-xl font-bold">
+          {item.title}
+        </h3>
+      </div>
+    );
+
+    return item.link ? (
+      <Link to={item.link} className={`block ${extraClass}`}>
+        {content}
+      </Link>
+    ) : (
+      <div className={extraClass}>{content}</div>
+    );
+  };
 
   return (
     <>
@@ -62,18 +100,8 @@ export default function Main_News_Section() {
           {/* DESKTOP GRID */}
           <div className="hidden md:grid grid-cols-2 lg:grid-cols-4 gap-6 place-items-center">
             {cards.map((item, i) => (
-              <div key={i} className="w-full max-w-[260px] group">
-                <div className="relative rounded-2xl overflow-hidden shadow-lg">
-                  <img
-                    src={item.img}
-                    alt={item.title}
-                    className="w-full h-[300px] object-cover group-hover:scale-110 transition duration-500"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
-                  <h3 className="absolute bottom-4 left-4 text-white text-xl font-bold">
-                    {item.title}
-                  </h3>
-                </div>
+              <div key={i} className="w-full max-w-[260px]">
+                {renderCard(item, "w-full group")}
               </div>
             ))}
           </div>
@@ -87,19 +115,7 @@ export default function Main_News_Section() {
               >
                 {cards.map((item, i) => (
                   <div key={i} className="min-w-full flex justify-center">
-                    <div className="w-[260px]">
-                      <div className="relative rounded-2xl overflow-hidden shadow-lg">
-                        <img
-                          src={item.img}
-                          alt={item.title}
-                          className="w-full h-[300px] object-cover"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
-                        <h3 className="absolute bottom-4 left-4 text-white text-xl font-bold">
-                          {item.title}
-                        </h3>
-                      </div>
-                    </div>
+                    {renderCard(item, "w-[260px]")}
                   </div>
                 ))}
               </div>

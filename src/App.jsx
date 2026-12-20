@@ -66,6 +66,10 @@ import Boudhanath from "./Component/Boudhanath";
 import GarissonChurch from "./Component/GarrisonChurch";
 import Jaunpur from "./Component/Jaunpur";
 import Manang from "./Component/Manang";
+import UttarPradesh from "./Component/UttarPradesh";
+import Delhi from "./Component/Delhi";
+import Nepal from "./Component/Nepal";
+import Uttarakhand from "./Component/Uttarakhand";
 function ScrollToTop() {
   const { pathname } = useLocation();
   useEffect(() => {
@@ -145,6 +149,10 @@ function App() {
 
               {/* EVENTS FIXED */}
               <Route path="/events" element={<Events />} />
+              <Route path="/uttar-pradesh" element={<UttarPradesh />} />
+              <Route path="/nepal" element={<Nepal/>} />
+              <Route path="/uttarakhand" element={<Uttarakhand />} />
+              <Route path="/delhi" element={<Delhi />} />
 
               <Route path="/photostory" element={<PhotoStory1 />} />
               <Route path="/events/:slug" element={<Events />} />

@@ -15,7 +15,8 @@ const Footer = () => {
           {/* LEFT */} 
           <div> 
             <img src="/Image/logo1.png" alt="logo" className="w-72 h-32 mb-4" /> 
-            <p className="text-gray-200 leading-relaxed"> Thank you for visiting our official Travel website. Stay connected with us on social media for the latest updates. </p> 
+            <p className="text-gray-200 leading-relaxed"> Thank you for visiting our official website. 
+              Stay connected with us for the latest updates. </p> 
           </div> 
           {/* QUICK LINKS */} 
           <div> 
@@ -25,15 +26,16 @@ const Footer = () => {
               <li><Link to="/privacy" className="hover:text-yellow-400">Privacy Policy</Link></li> 
               <li><Link to="/disc" className="hover:text-yellow-400">Disclaimer</Link></li> 
               <li><Link to="/donate" className="hover:text-yellow-400">Donate</Link></li> 
+              <li><Link to="/feedback" className="hover:text-yellow-400">Feedback</Link></li> 
             </ul> 
           </div> 
           {/* 🔥 NEW SECTION (FROM IMAGE) */} 
           <div> 
             <h2 className="text-xl font-semibold mb-4 text-yellow-400"> Book Trek Packages </h2> 
             <ul className="space-y-2 text-gray-200"> 
-              <li><Link to="Kedar" className="hover:text-yellow-400">Kedarkantha Trek Pacakage</Link></li> 
-              <li><Link to="#" className="hover:text-yellow-400">Kedarnath Trek Pacakage</Link></li> 
-              <li><Link to="#" className="hover:text-yellow-400">Tungnath Trek Pacakage</Link></li> 
+              <li><Link to="Kedar" className="hover:text-yellow-400">Kedarkantha Trek Package</Link></li> 
+              <li><Link to="#" className="hover:text-yellow-400">Kedarnath Trek Package</Link></li> 
+              <li><Link to="#" className="hover:text-yellow-400">Tungnath Trek Package</Link></li> 
             </ul> 
           </div> 
           {/* CONTACT */} 
