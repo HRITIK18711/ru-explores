@@ -391,6 +391,22 @@ const storiesData = {
     
      
   ],
+  "ajmer-rajasthan-web-story": [
+    {image: "/Image/01-ajmer-rajasthan-web-story.jpg"},
+    {image: "/Image/02-prithviraj-chauhan-smarak-ajmer-rajasthan-web-story.jpg"},
+    {image: "/Image/03-khwaja-moinuddin-chisti-dargah-ajmer-rajasthan-web-story.jpg"},
+    {image: "/Image/04-dhai-din-ka-jhopda-ajmer-rajasthan-web-story.jpg"},
+    {image: "/Image/05-sone-ji-ki-nasiya-nareli-temple-ajmer-rajasthan-web-story.jpg"},
+    {image: "/Image/06-mayo-college-akbari-fort-ajmer-rajasthan-web-story.jpg"},
+    {image: "/Image/07-sweets-ajmer-rajasthan-web-story.jpg"},
+    {image: "/Image/08-kishangarh-marble-yard-ajmer-rajasthan-web-story.jpg"},
+    {image: "/Image/09-pushkar-lake-ajmer-rajasthan-web-story.jpg"},
+    {image: "/Image/10-anasagar-baradari-daulat-bagh-ajmer-rajasthan-web-story.jpg"},
+    {image: "/Image/11-varun-sagar-ajmer-rajasthan-web-story.jpg"},
+    {image: "/Image/11-varun-sagar-ajmer-rajasthan-web-story.jpg"},
+    
+     
+  ],
 };
 
 const thumbnails = {
