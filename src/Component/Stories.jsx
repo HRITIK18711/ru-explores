@@ -407,6 +407,25 @@ const storiesData = {
     
      
   ],
+  "jaipur-rajasthan-web-story": [
+    {image: "/Image/01-jaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/02-hawa-mahal-jaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/03-amer-fort-jaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/04-patrika-gate-jaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/05-albert-hall-museum-jaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/06-nahargarh-fort-jaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/07-jal-mahal-jaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/08-jantar-mantar-jaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/09-city-palace-jaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/10-maniharon-ki-gali-lac-bangles-jaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/11-raj-kachori-daal-baati-of-rajasthan-jaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/12-art-craft-tradition-jaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/13-sweets-of-rajasthan-jaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/14-11-sweets-of-rajasthan-jaipur-rajasthan-web-story.jpg"},
+    
+     
+  ],
+  
 };
 
 const thumbnails = {
