@@ -421,7 +421,25 @@ const storiesData = {
     {image: "/Image/11-raj-kachori-daal-baati-of-rajasthan-jaipur-rajasthan-web-story.jpg"},
     {image: "/Image/12-art-craft-tradition-jaipur-rajasthan-web-story.jpg"},
     {image: "/Image/13-sweets-of-rajasthan-jaipur-rajasthan-web-story.jpg"},
-    {image: "/Image/14-11-sweets-of-rajasthan-jaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/14-jaipur-rajasthan-web-story.jpg"},
+    
+     
+  ],
+  "jaipur-rajasthan-web-story": [
+    {image: "/Image/01-kolkata-west-bengal-web-story.jpg"},
+    {image: "/Image/02-howrah-bridge-hoogly-river-kolkata-west-bengal-web-story.jpg"},
+    {image: "/Image/03-marigold-market-club-kachori-bhar-chai-kolkata-west-bengal-web-story.jpg"},
+    {image: "/Image/04-maa-dakshineshwari-kali-temple-kolkata-west-bengal-web-story.jpg"},
+    {image: "/Image/05-kumartuli-potter-quarter-kolkata-west-bengal-web-story.jpg"},
+    {image: "/Image/06-tram-yellow-taxi-kolkata-west-bengal-web-story.jpg"},
+    {image: "/Image/07-boi-para-indian-coffee-house-kolkata-west-bengal-web-story.jpg"},
+    {image: "/Image/08-victoria-memorial-kolkata-west-bengal-web-story.jpg"},
+    {image: "/Image/09-birla-planeterium-alipore-zoo-eco-park-kolkata-west-bengal-web-story.jpg"},
+    {image: "/Image/10-eden-gardens-kolkata-west-bengal-web-story.jpg"},
+    {image: "/Image/11-rasgulla-mishti-doi-sandesh-sweets-kolkata-west-bengal-web-story.jpg"},
+    {image: "/Image/12-biswa-bangla-gate-restaurant-kolkata-west-bengal-web-story.jpg"},
+    {image: "/Image/13-maa-durga-pooja-kolkata-west-bengal-web-story.jpg"},
+    {image: "/Image/14-kolkata-west-bengal-web-story.jpg"},
     
      
   ],
