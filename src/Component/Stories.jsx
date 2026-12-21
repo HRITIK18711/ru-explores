@@ -403,7 +403,7 @@ const storiesData = {
     {image: "/Image/09-pushkar-lake-ajmer-rajasthan-web-story.jpg"},
     {image: "/Image/10-anasagar-baradari-daulat-bagh-ajmer-rajasthan-web-story.jpg"},
     {image: "/Image/11-varun-sagar-ajmer-rajasthan-web-story.jpg"},
-    {image: "/Image/11-varun-sagar-ajmer-rajasthan-web-story.jpg"},
+    {image: "/Image/12-ajmer-rajasthan-web-story.jpg"},
     
      
   ],
