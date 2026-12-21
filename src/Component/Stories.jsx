@@ -425,7 +425,7 @@ const storiesData = {
     
      
   ],
-  "jaipur-rajasthan-web-story": [
+  "kolkata-west-bengal-web-story": [
     {image: "/Image/01-kolkata-west-bengal-web-story.jpg"},
     {image: "/Image/02-howrah-bridge-hoogly-river-kolkata-west-bengal-web-story.jpg"},
     {image: "/Image/03-marigold-market-club-kachori-bhar-chai-kolkata-west-bengal-web-story.jpg"},
