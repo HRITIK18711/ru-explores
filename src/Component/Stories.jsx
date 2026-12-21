@@ -443,6 +443,27 @@ const storiesData = {
     
      
   ],
+  "udaipur-rajasthan-web-story": [
+    {image: "/Image/01-udaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/02-city-palace-udaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/03-jagdish-temple-udaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/04-bagore-ki-haweli-udaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/05-jagat-niwas-palace-udaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/06-ambrai-ghat-udaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/07-fateh-sagar-lake-udaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/08-saheliyon-ki-bari-udaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/09-doodh-talai-udaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/10-sajjangarh-palace-udaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/11-shilpgram-udaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/12-ahar-cenotaphs-udaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/13-car-museum-udaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/14-bahubali-hills-udaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/15-hathi-pol-bada-bazaar-udaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/16-sweets-ghewar-kachori-dal-baati-udaipur-rajasthan-web-story.jpg"},
+    {image: "/Image/17-udaipur-rajasthan-web-story.jpg"},
+    
+     
+  ],
   
 };
 
