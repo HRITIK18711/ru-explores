@@ -464,6 +464,24 @@ const storiesData = {
     
      
   ],
+  "ghats-of-varanasi-uttar-pradesh": [
+    {image: "/Image/01-ghats-of-varanasi-uttar-pradesh.jpg"},
+    {image: "/Image/02-assi-ghat-ghats-of-varanasi-uttar-pradesh.jpg"},
+    {image: "/Image/03-tulsi-ghat-ghats-of-varanasi-uttar-pradesh.jpg"},
+    {image: "/Image/04-kedar-ghat-ghats-of-varanasi-uttar-pradesh.jpg"},
+    {image: "/Image/05-harishchandra-ghat-ghats-of-varanasi-uttar-pradesh.jpg"},
+    {image: "/Image/06-dashashwamedh-ghat-ghats-of-varanasi-uttar-pradesh.jpg"},
+    {image: "/Image/07-man-mandir-ghat-ghats-of-varanasi-uttar-pradesh.jpg"},
+    {image: "/Image/08-manikarnika-ghat-ghats-of-varanasi-uttar-pradesh.jpg"},
+    {image: "/Image/09-scindia-ghat-ghats-of-varanasi-uttar-pradesh.jpg"},
+    {image: "/Image/10-lalita-ghat-ghats-of-varanasi-uttar-pradesh.jpg"},
+    {image: "/Image/11-adi-keshav-ghat-ghats-of-varanasi-uttar-pradesh.jpg"},
+    {image: "/Image/12-panchganga-ghat-ghats-of-varanasi-uttar-pradesh.jpg"},
+    {image: "/Image/13-namo-ghat-ghats-of-varanasi-uttar-pradesh.jpg"},
+    {image: "/Image/14-ghats-of-varanasi-uttar-pradesh.jpg"},
+    
+     
+  ],
   
 };
 

@@ -4,6 +4,13 @@ import { useEffect, useState } from "react";
 
 export const stories = [
   {
+    id: 35,
+    slug: "ghats-of-varanasi-uttar-pradesh",
+    title: "Ghats of Varanasi",
+    createdBy: "Syed Adliya Ghayas",
+    image: "/Image/01-ghats-of-varanasi-uttar-pradesh.jpg",
+  },
+  {
     id: 34,
     slug: "udaipur-rajasthan-web-story",
     title: "Udaipur Rajasthan",
