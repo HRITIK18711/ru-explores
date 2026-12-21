@@ -8,7 +8,7 @@ export const stories = [
     slug: "kolkata-west-bengal-web-story",
     title: "Kolkata Paschimbanga (West Bengal)",
     createdBy: "Syed Adliya Ghayas",
-    image: "/Image/01-jaipur-rajasthan-web-story.jpg",
+    image: "/Image/01-kolkata-west-bengal-web-story.jpg",
   },
   {
     id: 32,
