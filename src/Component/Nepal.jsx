@@ -2,7 +2,13 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 
 const nepal_stories = [
-   {slug:"chitwan-national-park-nepal-travel-guide",
+  {
+    slug:"dhulikhel-nepal-travel-guide",
+    title:"Dhulikhel, Nepal: Places to Visit, Things to Do & Travel Guide",
+    image:"/Image/13-kailashnath-mahadev-sangi-dhulikhel-nepal.jpg"
+  },
+   {
+    slug:"chitwan-national-park-nepal-travel-guide",
     title:"Chitwan National Park Nepal: A Complete Travel Guide",
     image:"/Image/03-greater-rhino--chitwan-national-park-nepal.jpg"
   },

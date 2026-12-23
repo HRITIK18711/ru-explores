@@ -72,6 +72,7 @@ import Nepal from "./Component/Nepal";
 import Uttarakhand from "./Component/Uttarakhand";
 import Chandragiri from "./Component/Chandragiri";
 import Chitwan from "./Component/Chitwan";
+import Dhulikhel from ".Component/Dhulikhel";
 function ScrollToTop() {
   const { pathname } = useLocation();
   useEffect(() => {
@@ -359,6 +360,10 @@ function App() {
               <Route
                 path="/chitwan-national-park-nepal-travel-guide"
                 element={<Chitwan/>}
+              />
+              <Route
+                path="/dhulikhel-nepal-travel-guide"
+                element={<Dhulikhel/>}
               />
 
             </Routes>
