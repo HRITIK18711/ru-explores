@@ -1,1 +1,38 @@
 @import "tailwindcss";
+
+@theme {
+  --font-serif: "Lora", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+/* Global typography for all article pages */
+.max-w-4xl.bg-white {
+  font-family: var(--font-serif);
+  color: #111827; /* text-gray-900 */
+}
+
+/* Headings & Tables in Plus Jakarta Sans */
+.max-w-4xl.bg-white h1,
+.max-w-4xl.bg-white h2,
+.max-w-4xl.bg-white h3,
+.max-w-4xl.bg-white h4,
+.max-w-4xl.bg-white table,
+.max-w-4xl.bg-white th,
+.max-w-4xl.bg-white td {
+  font-family: var(--font-sans);
+}
+
+/* Darker text, full justification, and auto-hyphenation for article paragraphs */
+.max-w-4xl.bg-white p:not(.text-blue-500) {
+  color: #111827; /* overrides text-gray-700 */
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  line-height: 1.8;
+}
+
+/* Keep image source captions left-aligned and clean */
+.max-w-4xl.bg-white p.text-blue-500 {
+  font-family: var(--font-sans);
+  text-align: left;
+}
