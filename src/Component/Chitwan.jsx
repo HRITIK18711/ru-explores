@@ -22,7 +22,7 @@ const Chitwan = () => {
                 </p>
 
                 <SectionImage
-                    src="/Image/01-chitwan-national-park-aerial-view-nepal.jpg"
+                    src="/Image/01-aerial-view-chitwan-national-park-nepal.jpg"
                     source="YouTube/Wildlife Israel Yuval Dax"
                     alt="Chitwan National Park Aerial View Nepal"
                 />
@@ -49,7 +49,7 @@ const Chitwan = () => {
                 </h2>
 
                 <SectionImage
-                    src="/Image/02-jungle-wildlife-camp-sauraha-chitwan-nepal.jpg"
+                    src="/Image/02-jungle-safari-chitwan-national-park-nepal.jpg"
                     alt="Jungle Wildlife Camp Chitwan National Park Sauraha"
                 />
 
@@ -140,7 +140,7 @@ const Chitwan = () => {
                 </h2>
 
                 <SectionImage
-                    src="/Image/03-one-horned-rhinoceros-chitwan-nepal.jpg"
+                    src="/Image/03-greater-rhino--chitwan-national-park-nepal.jpg"
                     source="Wikimedia Commons"
                     alt="Greater One-Horned Rhinoceros Chitwan National Park Nepal"
                 />
@@ -169,7 +169,7 @@ const Chitwan = () => {
                 {/* Chitwan National Park */}
                 <h3 className="text-xl font-bold mt-6 mb-2 text-gray-900">Chitwan National Park</h3>
                 <SectionImage
-                    src="/Image/04-bengal-tiger-chitwan-national-park-nepal.jpg"
+                    src="/Image/04-tiger--chitwan-national-park-nepal.jpg"
                     source="Wikimedia Commons"
                     alt="Bengal Tiger in Chitwan National Park Nepal"
                 />
@@ -180,7 +180,7 @@ const Chitwan = () => {
                 {/* Rapti River */}
                 <h3 className="text-xl font-bold mt-6 mb-2 text-gray-900">Rapti River</h3>
                 <SectionImage
-                    src="/Image/05-rapti-river-chitwan-nepal.jpg"
+                    src="/Image/05-rapti-river-chitwan-national-park-nepal.jpg"
                     source="Wikimedia Commons"
                     alt="Rapti River Chitwan Nepal"
                 />
@@ -191,7 +191,7 @@ const Chitwan = () => {
                 {/* Bish Hazari Lake */}
                 <h3 className="text-xl font-bold mt-6 mb-2 text-gray-900">Bish Hazari Lake</h3>
                 <SectionImage
-                    src="/Image/06-bish-hazari-lake-chitwan-nepal.jpg"
+                    src="/Image/06-bish-hazari-lake-chitwan-national-park-nepal.jpg"
                     source="Wikimedia Commons"
                     alt="Bish Hazari Lake Chitwan Nepal"
                 />
@@ -202,7 +202,7 @@ const Chitwan = () => {
                 {/* Elephant Breeding Center */}
                 <h3 className="text-xl font-bold mt-6 mb-2 text-gray-900">Elephant Breeding Center</h3>
                 <SectionImage
-                    src="/Image/07-elephant-breeding-center-chitwan-nepal.jpg"
+                    src="/Image/07-elephant-breeding-centre-chitwan-national-park-nepal.jpg"
                     source="Wikimedia Commons"
                     alt="Elephant Breeding Center Chitwan Nepal"
                 />
@@ -213,7 +213,7 @@ const Chitwan = () => {
                 {/* Gharial Breeding Center */}
                 <h3 className="text-xl font-bold mt-6 mb-2 text-gray-900">Gharial Breeding Center</h3>
                 <SectionImage
-                    src="/Image/08-gharial-breeding-center-chitwan-nepal.jpg"
+                    src="/Image/08-gharial-breeding-centre-chitwan-national-park-nepal.jpg"
                     source="Wikimedia Commons"
                     alt="Gharial Breeding Center Chitwan Nepal"
                 />
@@ -224,7 +224,7 @@ const Chitwan = () => {
                 {/* Tharu Villages */}
                 <h3 className="text-xl font-bold mt-6 mb-2 text-gray-900">Tharu Villages</h3>
                 <SectionImage
-                    src="/Image/09-tharu-village-chitwan-nepal.jpg"
+                    src="/Image/09-tharu-village-chitwan-national-park-nepal.jpg"
                     source="Wikimedia Commons"
                     alt="Tharu Village Chitwan Nepal"
                 />
@@ -238,7 +238,7 @@ const Chitwan = () => {
                 </h2>
 
                 <SectionImage
-                    src="/Image/10-wildlife-of-chitwan-national-park-nepal.jpg"
+                    src="/Image/10-wildlife-chitwan-national-park-nepal.jpg"
                     source="Wikimedia Commons"
                     alt="Wildlife of Chitwan National Park Nepal"
                 />
@@ -257,7 +257,7 @@ const Chitwan = () => {
                 </h2>
 
                 <SectionImage
-                    src="/Image/11-sauraha-rhino-statue-chitwan-nepal.jpg"
+                    src="/Image/11-sauraha-chitwan-national-park-nepal.jpg"
                     alt="Sauraha Town Chitwan Nepal"
                 />
 
@@ -384,7 +384,7 @@ const Chitwan = () => {
                 </h2>
 
                 <SectionImage
-                    src="/Image/12-shashwat-dham-nawalpur-nepal.jpg"
+                    src="/Image/12-shashwat-dham-chitwan-national-park-nepal.jpg"
                     source="Wikimedia Commons"
                     alt="Shashwat Dham near Chitwan Nepal"
                 />
@@ -424,7 +424,7 @@ const Chitwan = () => {
                 </div>
 
                 <SectionImage
-                    src="/Image/13-hatti-chowk-i-love-sauraha-chitwan-nepal.jpg"
+                    src="/Image/13-sauraha-chitwan-national-park-nepal.jpg"
                     alt="Hatti Chowk I Love Sauraha Chitwan Nepal"
                 />
 

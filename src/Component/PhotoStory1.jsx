@@ -2,9 +2,9 @@ import React from "react";
 import { Link } from "react-router-dom";
 
 const trending_stories = [
-  {slus:"chitwan-national-park-nepal-travel-guide",title:"Chitwan National Park Nepal: A Complete Travel Guide",image:"/Image/03-greater-rhino--chitwan-national-park-nepal.jpg"},
+  {slug:"chitwan-national-park-nepal-travel-guide",title:"Chitwan National Park Nepal: A Complete Travel Guide",image:"/Image/03-greater-rhino--chitwan-national-park-nepal.jpg"},
   {slug:"chandragiri-hills-nepal-travel-guide",title:"Chandragiri Hills, Nepal: Best Places to Visit, Things to Do & Complete Travel Guide",image:"/Image/11-chandragiri-hills-nepal.jpg"},
-   {slug:"manang-nepal-travel-guide",title:"Manang Nepal: Travel Guide, Places to Visit, Route & Things to Do",image:"/Image/01-manang-annapurna-3-gangapurna-nepal.jpg"},
+  {slug:"manang-nepal-travel-guide",title:"Manang Nepal: Travel Guide, Places to Visit, Route & Things to Do",image:"/Image/01-manang-annapurna-3-gangapurna-nepal.jpg"},
   {slug:"jaunpur-uttar-pradesh",title:"Shiraz-E-Hind Jaunpur: A Journey Through Sharqi Grandeur",image:"/Image/01-jaunpur-uttar-pradesh.jpg"},
   {slug:"all-saints-garrison-church-lucknow-uttar-pradesh",title:"The Red-Brick Heritage: All Saints Garrison Church Lucknow",image:"/Image/01-all-saints-garrison-church-lucknow-uttar-pradesh-01.jpg"},
   {slug:"boudhanath-stupa-kathmandu-nepal",title:"Boudhanath Stupa, Kathmandu: History, Timings, Entry Fee & Travel Guide",image:"/Image/01-boudhanath-temple-ariel-view-kathmandu-nepal-pexels-volker-meyer.jpg"}, 
