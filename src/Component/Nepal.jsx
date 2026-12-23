@@ -2,6 +2,14 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 
 const nepal_stories = [
+   {slug:"chitwan-national-park-nepal-travel-guide",
+    title:"Chitwan National Park Nepal: A Complete Travel Guide",
+    image:"/Image/03-greater-rhino--chitwan-national-park-nepal.jpg"
+  },
+  {slug:"chandragiri-hills-nepal-travel-guide",
+   title:"Chandragiri Hills, Nepal: Best Places to Visit, Things to Do & Complete Travel Guide",
+   image:"/Image/11-chandragiri-hills-nepal.jpg"
+  },
   {
     slug: "manang-nepal-travel-guide",
     title: "Manang Nepal: Travel Guide, Places to Visit, Route & Things to Do",
