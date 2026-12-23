@@ -22,7 +22,7 @@ const Chandragiri = () => {
                 </p>
 
                 <SectionImage
-                    src="/Image/01-chandragiri-cable-car-himalayas-nepal.jpg"
+                    src="/Image/01-cable-car-mountain-view-chandragiri-hills-nepal.jpg"
                     source="RU Explores"
                     alt="Chandragiri Cable Car with Himalayan Views Nepal"
                 />
@@ -37,7 +37,7 @@ const Chandragiri = () => {
                 </h2>
 
                 <SectionImage
-                    src="/Image/02-chandragiri-hills-entrance-gate-nepal.jpg"
+                    src="/Image/02-entry-gate-chandragiri-hills-nepal.jpg"
                     source="RU Explores"
                     alt="Chandragiri Hills Entrance Gate Nepal"
                 />
@@ -101,7 +101,7 @@ const Chandragiri = () => {
                 </h2>
 
                 <SectionImage
-                    src="/Image/03-chandragiri-hills-clouds-himalayas-nepal.jpg"
+                    src="/Image/03-aerial-vie-chandragiri-hills-nepal-travel-guide.jpg"
                     source="RU Explores"
                     alt="View from Chandragiri Hills Nepal"
                 />
@@ -126,7 +126,7 @@ const Chandragiri = () => {
                 {/* Chandragiri Cable Car */}
                 <h3 className="text-xl font-bold mt-6 mb-2 text-gray-900">Chandragiri Cable Car</h3>
                 <SectionImage
-                    src="/Image/04-chandragiri-cable-car-nepal.jpg"
+                    src="/Image/04-cable-car-chandragiri-hills-nepal.jpg"
                     source="Wikimedia Commons"
                     alt="Chandragiri Cable Car Nepal"
                 />
@@ -137,7 +137,7 @@ const Chandragiri = () => {
                 {/* Bhaleshwor Mahadev Temple */}
                 <h3 className="text-xl font-bold mt-6 mb-2 text-gray-900">Bhaleshwor Mahadev Temple</h3>
                 <SectionImage
-                    src="/Image/05-bhaleshwor-mahadev-temple-chandragiri-nepal.jpg"
+                    src="/Image/05-bhaleshwor-mahadev-chandragiri-hills-nepal.jpg"
                     source="RU Explores"
                     alt="Bhaleshwor Mahadev Temple Chandragiri Hills Nepal"
                 />
@@ -148,7 +148,7 @@ const Chandragiri = () => {
                 {/* View Tower, Viewing Decks and Nature Trails */}
                 <h3 className="text-xl font-bold mt-6 mb-2 text-gray-900">View Tower, Viewing Decks and Nature Trails</h3>
                 <SectionImage
-                    src="/Image/06-chandragiri-view-tower-nepal.jpg"
+                    src="/Image/06-view-tower-chandragiri-hills-nepal.jpg"
                     source="Wikimedia Commons"
                     alt="Chandragiri Hills View Tower Nepal"
                 />
@@ -162,7 +162,7 @@ const Chandragiri = () => {
                 {/* Hilltop Recreation Area */}
                 <h3 className="text-xl font-bold mt-6 mb-2 text-gray-900">Hilltop Recreation Area</h3>
                 <SectionImage
-                    src="/Image/07-chandragiri-hilltop-recreation-area-nepal.jpg"
+                    src="/Image/07-recreational-activities-chandragiri-hills-nepal.jpg"
                     source="Wikimedia Commons"
                     alt="Chandragiri Hilltop Recreation Area Nepal"
                 />
@@ -182,7 +182,7 @@ const Chandragiri = () => {
                 </h2>
 
                 <SectionImage
-                    src="/Image/08-kathmandu-valley-view-chandragiri-nepal.jpg"
+                    src="/Image/08-kathmandu-view-chandragiri-hills-nepal.jpg"
                     source="Wikimedia Commons"
                     alt="Kathmandu Valley View from Chandragiri Hills Nepal"
                 />
@@ -237,7 +237,7 @@ const Chandragiri = () => {
                 </h2>
 
                 <SectionImage
-                    src="/Image/09-chandragiri-cable-car-clouds-nepal.jpg"
+                    src="/Image/09-cable-car-visit-chandragiri-hills-nepal.jpg"
                     source="RU Explores"
                     alt="Chandragiri Cable Car Above Clouds Nepal"
                 />
@@ -323,7 +323,7 @@ const Chandragiri = () => {
                 </h2>
 
                 <SectionImage
-                    src="/Image/10-dakshinkali-temple-nepal.jpg"
+                    src="/Image/10-pharping-cave-kathmandu-chandragiri-hills-nepal.jpg"
                     source="RU Explores"
                     alt="Dakshinkali Temple Nepal"
                 />
@@ -366,7 +366,7 @@ const Chandragiri = () => {
                 </div>
 
                 <SectionImage
-                    src="/Image/11-i-love-chandragiri-hills-nepal.jpg"
+                    src="/Image/11-chandragiri-hills-nepal.jpg"
                     source="RU Explores"
                     alt="I Love Chandragiri Hills Nepal"
                 />

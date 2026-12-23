@@ -351,6 +351,10 @@ function App() {
                 path="/jaunpur-uttar-pradesh"
                 element={<Jaunpur/>}
               />
+              <Route
+                path="/chandragiri-hills-nepal-travel-guide"
+                element={<Chandragiri/>}
+              />
 
             </Routes>
           </Layout>
