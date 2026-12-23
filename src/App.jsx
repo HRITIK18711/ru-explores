@@ -356,7 +356,6 @@ function App() {
                 path="/chandragiri-hills-nepal-travel-guide"
                 element={<Chandragiri/>}
               />
-              />
               <Route
                 path="/chitwan-national-park-nepal-travel-guide"
                 element={<Chitwan/>}
