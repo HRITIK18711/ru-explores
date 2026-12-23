@@ -72,7 +72,7 @@ import Nepal from "./Component/Nepal";
 import Uttarakhand from "./Component/Uttarakhand";
 import Chandragiri from "./Component/Chandragiri";
 import Chitwan from "./Component/Chitwan";
-import Dhulikhel from ".Component/Dhulikhel";
+import Dhulikhel from "./Component/Dhulikhel";
 function ScrollToTop() {
   const { pathname } = useLocation();
   useEffect(() => {
