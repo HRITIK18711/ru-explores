@@ -70,6 +70,7 @@ import UttarPradesh from "./Component/UttarPradesh";
 import Delhi from "./Component/Delhi";
 import Nepal from "./Component/Nepal";
 import Uttarakhand from "./Component/Uttarakhand";
+import Chandragiri from "./Component/Chandragiri";
 function ScrollToTop() {
   const { pathname } = useLocation();
   useEffect(() => {
